@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/TitoJarvis/
+*.spec.bak
+.tito-jarvis/
+*.wav
+!docs/*.wav
+.DS_Store
+Thumbs.db
+build/pyinstaller/
